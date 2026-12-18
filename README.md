@@ -74,24 +74,32 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="858" height="511" alt="image" src="https://github.com/user-attachments/assets/fd8f3878-82e0-4414-9919-88994cd8d483" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="892" height="310" alt="image" src="https://github.com/user-attachments/assets/155f689d-50dc-4f00-825c-665e4b45c6b7" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="866" height="595" alt="image" src="https://github.com/user-attachments/assets/234e429b-e1cc-4819-b435-ea0c5d31ec3a" />
+
+<img width="815" height="583" alt="image" src="https://github.com/user-attachments/assets/c3a21ba4-7ff8-411c-adeb-8e8d68a4c47c" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="922" height="707" alt="image" src="https://github.com/user-attachments/assets/96e5b195-8dfb-441d-8c62-1ac368d54bbe" />
+
+<img width="855" height="595" alt="image" src="https://github.com/user-attachments/assets/30b70590-e979-48cc-8bdf-8833f5524079" />
+
+<img width="872" height="276" alt="image" src="https://github.com/user-attachments/assets/4fd299f2-a4c7-4c2e-86ef-595b12d58fe5" />
+
+<img width="846" height="243" alt="image" src="https://github.com/user-attachments/assets/c6472360-92ee-4b8d-81eb-b0fbf459c90b" />
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi muito interessante eu interagir com DIO Agent, ainda preciso melhorar os parâmetros de pesquisa por conteudos relevantes para estudos que desejo realizar, no entanto, de resto achei muito intrigante como posso melhorar no meu desenvolvimento nos estudos e projetos futuros.
